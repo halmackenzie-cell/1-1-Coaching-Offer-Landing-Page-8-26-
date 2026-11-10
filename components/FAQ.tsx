@@ -16,15 +16,9 @@ const faqs = [
       "No. Your training program is built around whatever you actually have access to: a full gym, a home setup, a hotel gym on the road, whatever. I ask about your equipment and experience upfront specifically so the program fits your reality, not some ideal version of it. And if it needs to be adjusted along the way due to trips or changes in gym access, we do that in real time.",
   },
   {
-    question:
-      "What if I do everything right and still don't hit 20 lbs in 6 months?",
-    answer:
-      "Then I keep coaching you for free until you do. That's the guarantee: track your food, complete your workouts, hit your step targets, and complete every check-in for 6 months straight. If you've held up your end and the scale hasn't, I haven't earned my fee yet, so I keep working until it's done.",
-  },
-  {
     question: "Is there a contract? Can I cancel?",
     answer:
-      "No minimum commitment. You can stop anytime. That said, 6-12 months is where the real transformations happen (none of the client wins you're reading about happened within a few months), so I'll always encourage you to give it the runway to work.",
+      "There's a 6 month minimum and no maximum. After the first 6 months, you can stop anytime, or keep going for as long as it's working for you. I set the minimum because real transformations take time (none of the client wins you're reading about happened within a few months).",
   },
   {
     question: "How much time does this actually take each week?",

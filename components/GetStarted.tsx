@@ -36,9 +36,9 @@ export default function GetStarted() {
         <p className="mx-auto mt-8 max-w-2xl text-base text-gray-600">
           $3,250 enrollment fee (covers your onboarding call, custom
           nutrition plan, custom training program, and your first month of
-          coaching). Then $400/month after that. No minimum commitment,
-          though 6 months is strongly encouraged: that&apos;s where the
-          real transformations happen.
+          coaching). Then $400/month after that. There&apos;s a 6 month
+          minimum and no maximum, because that&apos;s when the real
+          transformations happen. Stay as long as it&apos;s working for you.
         </p>
 
         <p className="mt-6 text-sm text-gray-600">

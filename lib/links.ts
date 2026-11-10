@@ -4,4 +4,4 @@ export const BOOKING_URL =
 export const STRIPE_PAYMENT_LINK = "https://buy.stripe.com/9B6aEXcfI7PY34Z3Xt2go0n";
 
 export const PRICING_DISCLOSURE =
-  "Pricing: $3,250 enrollment fee today (includes month 1), then $400/month starting month 2";
+  "Pricing: $3,250 enrollment fee today (includes month 1), then $400/month starting month 2. 6 month minimum, no maximum.";
