@@ -166,9 +166,9 @@ export function ClientWins() {
           <div className="rounded-2xl border border-black/10 p-6">
             <TestimonialImage
               src="/testimonials/sammi-fitting-vs-wedding.jpg"
-              alt="Sammi at her first dress fitting and on her wedding day"
+              alt="Sammi P. at her first dress fitting and on her wedding day"
             />
-            <h3 className="mt-5 text-lg font-bold text-black">Sammi</h3>
+            <h3 className="mt-5 text-lg font-bold text-black">Sammi P.</h3>
             <p className="mt-2 text-sm font-semibold text-lime-700">
               30 lbs on her own, then 25 more with Hal
             </p>
