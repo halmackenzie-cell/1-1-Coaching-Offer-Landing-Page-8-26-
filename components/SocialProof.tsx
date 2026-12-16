@@ -151,7 +151,7 @@ export function ClientWins() {
             />
             <h3 className="mt-5 text-lg font-bold text-black">Yuriy A.</h3>
             <p className="mt-2 text-sm font-semibold text-lime-700">
-              210 lbs → 185 lbs: fat loss, then maintenance, then muscle
+              Lost 34.3 lbs, then moved into maintenance and muscle
               building
             </p>
             <p className="mt-3 text-base italic text-gray-600">
