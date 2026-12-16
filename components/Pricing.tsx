@@ -1,0 +1,158 @@
+import { BOOKING_URL, STRIPE_PAYMENT_LINK, STRIPE_COUPLES_LINK } from "@/lib/links";
+
+const blueprint = [
+  "Lifestyle questionnaire with my written feedback on your routine, food, drinks and training",
+  "Your fat loss targets: calories, protein and fiber, set to your goal and timeline",
+  "Sample meal plan and grocery list built around the food and restaurants you already eat",
+  "Custom training program built around your schedule, equipment and injury history, with video demos for every exercise",
+  "45-minute kickoff call to walk through the whole plan",
+  "Recipe library plus my guides for eating out and travel",
+];
+
+const monthOne = [
+  "Weekly check-ins with a personal Loom video back from me",
+  "Direct messaging in my coaching app",
+  "Unlimited strategy calls, on your schedule",
+  "Every perk listed above",
+];
+
+function Check() {
+  return (
+    <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-lime-400">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-3.5 w-3.5 text-black">
+        <path d="M5 13l4 4L19 7" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
+  );
+}
+
+function List({ items }: { items: string[] }) {
+  return (
+    <ul className="mt-4 space-y-3">
+      {items.map((item) => (
+        <li key={item} className="flex gap-3 text-base text-gray-600">
+          <Check />
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function Pricing() {
+  return (
+    <section id="pricing" className="px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-5xl">
+        <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
+          What Your Enrollment Covers
+        </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-center text-base text-gray-600 sm:text-lg">
+          $3,250 gets you two things: your Blueprint (the full custom plan,
+          built in your first 2 weeks) and your first month of 1:1 coaching.
+          From month 2 it&apos;s $400 a month.
+        </p>
+
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="rounded-2xl border border-black/10 p-6 sm:p-8">
+            <p className="text-sm font-bold uppercase tracking-widest text-lime-700">Part 1</p>
+            <h3 className="mt-1 text-xl font-bold text-black">Your Blueprint</h3>
+            <List items={blueprint} />
+          </div>
+          <div className="rounded-2xl border border-black/10 p-6 sm:p-8">
+            <p className="text-sm font-bold uppercase tracking-widest text-lime-700">Part 2</p>
+            <h3 className="mt-1 text-xl font-bold text-black">Month 1 of 1:1 Coaching</h3>
+            <List items={monthOne} />
+            <p className="mt-6 text-base text-gray-600">
+              Then $400 a month. Your card is charged automatically starting
+              about 5 weeks after you enroll, so there&apos;s nothing to
+              remember.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a
+            href={STRIPE_PAYMENT_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full rounded-full border-2 border-black px-8 py-4 text-base font-semibold text-black transition hover:bg-black hover:text-white sm:w-auto"
+          >
+            Enroll Now: $3,250
+          </a>
+          <a
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full rounded-full bg-black px-8 py-4 text-base font-semibold text-white shadow-sm transition hover:bg-gray-800 sm:w-auto"
+          >
+            Book a Free Call
+          </a>
+        </div>
+
+        {/* Couples */}
+        <div className="mx-auto mt-20 max-w-3xl rounded-2xl border-2 border-lime-400 bg-black p-6 text-center sm:p-10">
+          <span className="inline-block rounded-full bg-lime-400 px-4 py-1 text-xs font-bold uppercase tracking-widest text-black sm:text-sm">
+            Coaching for Two
+          </span>
+          <h3 className="mt-4 text-2xl font-extrabold text-white sm:text-3xl">
+            Doing This With Your Partner?
+          </h3>
+          <p className="mx-auto mt-4 max-w-2xl text-base text-gray-300">
+            Same kitchen, same calendar, same Friday night pizza. When you
+            both have a plan, it gets a lot easier to stick to it. You each
+            get your own Blueprint (your bodies and goals are different) and
+            your own weekly check-ins and Loom videos, and I build the meals
+            and grocery list around how your household actually eats.
+          </p>
+          <div className="mx-auto mt-6 grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="rounded-xl bg-white/10 p-4">
+              <p className="text-3xl font-extrabold text-lime-400">$5,250</p>
+              <p className="mt-1 text-sm text-gray-300">
+                enrollment for both of you (2 Blueprints + month 1)
+              </p>
+            </div>
+            <div className="rounded-xl bg-white/10 p-4">
+              <p className="text-3xl font-extrabold text-lime-400">$650/mo</p>
+              <p className="mt-1 text-sm text-gray-300">for both of you, from month 2</p>
+            </div>
+          </div>
+          <p className="mx-auto mt-4 max-w-xl text-sm text-gray-400">
+            Two separate enrollments would be $6,500 up front and $800 a
+            month. Coaching together saves you $1,250 to start and $150
+            every month after.
+          </p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a
+              href={STRIPE_COUPLES_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full rounded-full bg-lime-400 px-8 py-4 text-base font-semibold text-black transition hover:bg-lime-300 sm:w-auto"
+            >
+              Enroll Together: $5,250
+            </a>
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full rounded-full border-2 border-white px-8 py-4 text-base font-semibold text-white transition hover:bg-white hover:text-black sm:w-auto"
+            >
+              Book a Call Together
+            </a>
+          </div>
+        </div>
+
+        {/* Challenge credit */}
+        <div className="mx-auto mt-12 max-w-3xl rounded-2xl bg-lime-100 p-6 text-center sm:p-8">
+          <h3 className="text-lg font-bold text-black sm:text-xl">
+            Did the Winter Shred Showdown?
+          </h3>
+          <p className="mx-auto mt-3 max-w-2xl text-base text-gray-700">
+            Your entry fee comes off your enrollment if you sign up by
+            January 31 ($49 solo, $79 for two). Book a call or reply to any
+            of my challenge emails and I&apos;ll set it up.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}

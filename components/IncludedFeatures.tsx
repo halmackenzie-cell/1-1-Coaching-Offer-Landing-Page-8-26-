@@ -2,7 +2,7 @@ const bucket1 = [
   {
     title: "Personalized Lifestyle Assessment & Programming",
     description:
-      "A full analysis of your current routine, with specific feedback and habit-building steps that fit inside the life you already have, not a life you'd need to rebuild from scratch.",
+      "A full analysis of your current routine, with specific feedback and habit-building steps that fit inside the life you already have.",
   },
   {
     title: "Custom Training Program",
@@ -12,7 +12,7 @@ const bucket1 = [
   {
     title: "Custom Nutrition Program",
     description:
-      "Calorie and macro targets set to your body composition goals and timeline, paired with suggested meals and recipes built around restaurants and foods you already eat, not a meal plan you have to overhaul your life for.",
+      "Calorie and macro targets set to your body composition goals and timeline, paired with suggested meals and recipes built around the restaurants and foods you already eat.",
   },
   {
     title: "Unlimited 1:1 Strategy Calls",

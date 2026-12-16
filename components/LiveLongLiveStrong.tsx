@@ -78,7 +78,7 @@ export default function LiveLongLiveStrong() {
           healthier life with the capacity to actually enjoy it. Live Long,
           Live Strong is a comprehensive health performance advisory built
           around the metrics genuinely tied to how long you live and how
-          well you live, not vanity numbers.
+          well you live.
         </p>
         <p className="mx-auto mt-4 max-w-2xl text-center text-base text-gray-600 sm:text-lg">
           I test where you actually stand across five pillars, build you a

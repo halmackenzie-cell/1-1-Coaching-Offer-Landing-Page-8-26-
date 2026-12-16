@@ -2,23 +2,23 @@ const faqs = [
   {
     question: "What if I travel a lot or have an unpredictable schedule?",
     answer:
-      "That's exactly what the Weekly Average Approach is built for. One bad day, one travel week, one chaotic month at work: none of it derails you, because we're tracking averages, not perfection. My most successful clients have transformed their physiques while navigating work trips, vacations, family responsibilities, and packed social calendars. They don't wait until “when things calm down” as let's be honest, that never happens. The plan we built fits into your life, not the other way around.",
+      "That's exactly what the Weekly Average Approach is built for. One bad day, one travel week, one chaotic month at work: none of it derails you, because we're tracking weekly averages. My most successful clients have transformed their physiques while navigating work trips, vacations, family responsibilities, and packed social calendars. They don't wait until “when things calm down” (let's be honest, that never happens). The plan we build fits into the life you already have.",
   },
   {
     question:
       "I've tried diets and coaches before and it didn't stick. Why would this be different?",
     answer:
-      "Because this isn't a 12-week transformation that unwinds the moment you stop paying attention. We build systems and habits into your day to day routine, and execute them together long enough to make it part of your identity. You have a real person (me) who will not let you fall off track, not an automated AI chatbot.",
+      "We build systems and habits into your day to day routine, then execute them together long enough to make them part of your identity. That's what keeps the weight off after the first 12 weeks. And you have a real person (me) who will not let you fall off track.",
   },
   {
     question: "Do I need a gym, or special equipment?",
     answer:
-      "No. Your training program is built around whatever you actually have access to: a full gym, a home setup, a hotel gym on the road, whatever. I ask about your equipment and experience upfront specifically so the program fits your reality, not some ideal version of it. And if it needs to be adjusted along the way due to trips or changes in gym access, we do that in real time.",
+      "No. Your training program is built around whatever you actually have access to: a full gym, a home setup, a hotel gym on the road, whatever. I ask about your equipment and experience upfront specifically so the program fits your reality. And if it needs to be adjusted along the way due to trips or changes in gym access, we do that in real time.",
   },
   {
-    question: "Is there a contract? Can I cancel?",
+    question: "How long should I plan on?",
     answer:
-      "There's a 6 month minimum and no maximum. After the first 6 months, you can stop anytime, or keep going for as long as it's working for you. I set the minimum because real transformations take time (none of the client wins you're reading about happened within a few months).",
+      "Most clients stay 6 months or longer, because real transformations take time (none of the client wins you're reading about happened in a few weeks). Your first month is included in enrollment, then coaching is $400 a month for as long as it's working for you.",
   },
   {
     question: "How much time does this actually take each week?",

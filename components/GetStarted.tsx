@@ -1,4 +1,4 @@
-import { BOOKING_URL, STRIPE_PAYMENT_LINK } from "@/lib/links";
+import { BOOKING_URL, STRIPE_PAYMENT_LINK, CONTACT_EMAIL } from "@/lib/links";
 
 export default function GetStarted() {
   return (
@@ -9,9 +9,8 @@ export default function GetStarted() {
         </h2>
 
         <p className="mx-auto mt-4 max-w-xl text-sm font-semibold text-black">
-          Due to the personalized nature of my approach, I only take on 2 new
-          1:1 clients per month: weekly Loom feedback and direct access
-          don&apos;t work if I&apos;m spread across 50 people.
+          I take on 2 to 3 new clients a month. Weekly Loom feedback and
+          direct access only work if I keep my roster small.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
@@ -34,16 +33,18 @@ export default function GetStarted() {
         </div>
 
         <p className="mx-auto mt-8 max-w-2xl text-base text-gray-600">
-          $3,250 enrollment fee (covers your onboarding call, custom
-          nutrition plan, custom training program, and your first month of
-          coaching). Then $400/month after that. There&apos;s a 6 month
-          minimum and no maximum, because that&apos;s when the real
-          transformations happen. Stay as long as it&apos;s working for you.
+          $3,250 enrollment (covers your Blueprint and your first month of
+          coaching), then $400/month from month 2. Most clients stay 6
+          months or longer: that&apos;s when the big transformations show up. Coaching
+          for two is $5,250, then $650/month for both of you.
         </p>
 
         <p className="mt-6 text-sm text-gray-600">
-          Questions? Email hal.mackenzie@gmail.com or text/call
-          914-522-2604.
+          Questions? Email{" "}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-2">
+            {CONTACT_EMAIL}
+          </a>{" "}
+          or text/call 914-522-2604.
         </p>
       </div>
     </section>

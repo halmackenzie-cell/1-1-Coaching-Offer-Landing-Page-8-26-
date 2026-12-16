@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL } from "@/lib/links";
+
 export default function Footer() {
   const year = new Date().getFullYear();
 
@@ -5,8 +7,8 @@ export default function Footer() {
     <footer className="border-t border-black/10 px-4 py-10 sm:px-6">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 text-center">
         <p className="text-sm text-gray-600">
-          <a href="mailto:hal.mackenzie@gmail.com" className="underline-offset-2 hover:underline">
-            hal.mackenzie@gmail.com
+          <a href={`mailto:${CONTACT_EMAIL}`} className="underline-offset-2 hover:underline">
+            {CONTACT_EMAIL}
           </a>{" "}
           &middot;{" "}
           <a href="tel:9145222604" className="underline-offset-2 hover:underline">

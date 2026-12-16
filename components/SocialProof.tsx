@@ -6,7 +6,7 @@ const videoTestimonials = [
     name: "Mike S.",
     youtubeId: "8jpxIBeGYOE",
     aspect: "aspect-[9/16]",
-    title: "Real Estate Private Equity, Madison International Realty",
+    title: "Real Estate Private Equity",
     description:
       "“Hal's greatest strength is that he created a program that works for the everyday person. He's not a body builder or professional athlete. He's a regular dude with a finance job that transformed his health and body without taking away his ‘life’. I lost 15 pounds (10% of weight) in 3 months with Hal. I gained strength, energy, and most importantly habits. His coaching has made a life long impact to me.”",
   },
@@ -39,14 +39,13 @@ export default function SocialProof() {
           </h3>
           <p className="mx-auto mt-4 max-w-3xl text-center text-base text-gray-600">
             After a decade of bad habits in my 20&apos;s compounding, I peaked
-            at 242 lbs in my early 30s. Over the next few years I lost ~70
-            pounds. More recently, I have gone through intentional,
-            structured muscle building and fat loss phases, gaining ~22lbs
-            over 10 months (the right way), and then losing ~24 lbs over 6
-            months, completely recomping my body. All while rising to an
-            executive level position in corporate finance, starting a
-            family, and refusing to sacrifice my social life and the foods
-            I enjoy.
+            at 242 lbs in my early 30s. Over the next few years I lost 67
+            lbs. Then I ran an 11-month muscle building phase (up 22 lbs, 16
+            of it lean mass), a 6-month cut (down 23 lbs) and a reverse diet.
+            I ended at about the same scale weight with a completely
+            different body. All while starting a family, running the most
+            stressful quarter of my finance career and building this
+            business on the side.
           </p>
           <div className="mt-8">
             <p className="text-center text-base font-semibold uppercase tracking-wide text-gray-500">
@@ -97,7 +96,7 @@ export default function SocialProof() {
 
           <div className="mt-10 text-center">
             <h3 className="text-xl font-bold text-black sm:text-2xl">
-              Lost <span className="text-lime-700">~70 lbs</span>, then went
+              Lost <span className="text-lime-700">67 lbs</span>, then went
               through intentional muscle building and fat loss phases,
               building the body of a superhero.
             </h3>

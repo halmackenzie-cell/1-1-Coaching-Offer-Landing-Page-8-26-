@@ -13,12 +13,11 @@ export default function Hero() {
           Life, or Your Beer
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-base text-gray-600 sm:text-lg">
-          1:1 holistic health coaching for high performers over 30 who want
-          to lose fat, build muscle, and maintain their quality of life as
-          they get older. Real systems, real accountability, real results.
-          Created by someone who transformed his own physique while working
-          in Corporate America for over 15 years, and now helps other high
-          achievers do the same.
+          1:1 coaching for busy professionals over 30 who want to lose the
+          last 10 to 25 lbs, build muscle and keep the life they&apos;ve
+          worked hard for. Built by a guy who spent 15 years in finance,
+          lost 67 lbs, then got jacked (while starting a family, holding down a
+          demanding job and keeping a real social life).
         </p>
 
         <div className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-6 sm:gap-10">
@@ -69,9 +68,8 @@ export default function Hero() {
         </div>
 
         <p className="mx-auto mt-4 max-w-xl text-sm font-semibold text-black">
-          Due to the personalized nature of my approach, I only take on 2 new
-          1:1 clients per month: weekly Loom feedback and direct access
-          don&apos;t work if I&apos;m spread across 50 people.
+          I take on 2 to 3 new clients a month. Weekly Loom feedback and
+          direct access only work if I keep my roster small.
         </p>
 
         <p className="mt-4 text-sm text-gray-600">{PRICING_DISCLOSURE}</p>
