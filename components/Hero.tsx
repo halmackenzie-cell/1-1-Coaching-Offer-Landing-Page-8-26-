@@ -15,10 +15,15 @@ export default function Hero() {
         <p className="mx-auto mt-6 max-w-2xl text-base text-gray-600 sm:text-lg">
           1:1 coaching for busy professionals over 30 who want to lose fat
           and build muscle without living in the gym or giving up the beer,
-          pizza and nights out they love. Built by a guy who spent 15 years
-          in finance, lost 67 lbs, then got jacked (while moving up to an
-          executive role, building this business and coaching clients on
-          the side, starting a family and keeping a real social life).
+          pizza and nights out they love.
+        </p>
+        <p className="mx-auto mt-4 max-w-2xl text-base font-semibold text-black sm:text-lg">
+          15 years in finance. Got up to 242 lbs. Lost 67. Then got jacked.
+        </p>
+        <p className="mx-auto mt-2 max-w-2xl text-base text-gray-600 sm:text-lg">
+          All while moving up to an executive role, starting a family,
+          building this business on the side and keeping a real social
+          life.
         </p>
 
         <div className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-6 sm:gap-10">
