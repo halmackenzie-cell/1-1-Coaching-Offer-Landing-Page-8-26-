@@ -17,7 +17,7 @@ const steps = [
   {
     when: "Month 6",
     title: "Down 20+ lbs, and you know how to keep it off",
-    body: "You know what to order anywhere, how to handle a vacation and how to bounce back from a big weekend. Keep coaching, or move to a lower-touch option to keep it off for life.",
+    body: "You know what to order anywhere, how to handle a vacation and how to bounce back from a big weekend. Keep coaching, or move to my lower-touch Keep It Off Plan: a monthly check-in and Loom, plus messaging.",
   },
 ];
 
