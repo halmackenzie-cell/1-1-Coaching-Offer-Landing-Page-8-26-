@@ -84,6 +84,22 @@ export default function Pricing() {
           </p>
         </div>
 
+        <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-black/10 p-6 sm:p-8">
+          <h3 className="text-lg font-bold text-black sm:text-xl">My Commitment to You</h3>
+          <p className="mt-3 text-base text-gray-700">
+            Complete every weekly check-in and follow your plan at least 90%
+            of the time for 6 months. If you haven&apos;t lost at least 10% of
+            your starting body weight (that&apos;s 20 lbs if you start at 200),
+            I&apos;ll coach you free until you do.
+          </p>
+          <p className="mt-3 text-sm italic text-gray-500">
+            Starting lean and focused on recomp or building muscle? We&apos;ll
+            agree on your 6-month target on your kickoff call (waist, body fat
+            or strength) and put it in writing.
+          </p>
+        </div>
+
+
         <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
             href={STRIPE_PAYMENT_LINK}
