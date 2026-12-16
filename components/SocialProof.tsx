@@ -116,29 +116,6 @@ export function ClientWins() {
         </h2>
         <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-3">
           <div className="rounded-2xl border border-black/10 p-6">
-            <TestimonialImage
-              src="/testimonials/ben-b-before-after.png"
-              alt="Ben B. before and after transformation"
-            />
-            <h3 className="mt-5 text-lg font-bold text-black">
-              Ben B. (&quot;Benny the Beast&quot;)
-            </h3>
-            <p className="mt-3 text-base italic text-gray-600">
-              &quot;Working with Hal changed my life, and I&apos;ll be
-              forever grateful to him for that. By following his program I
-              lost 28lbs while gaining a tremendous amount of energy and
-              confidence. Hal&apos;s coaching equipped me with a true
-              understanding of how and what to eat and in a way that fits
-              real life. It&apos;s so powerful that 10 months later, I
-              haven&apos;t gained a single pound. Let that sink in. Hal&apos;s
-              results are permanent. His approach is sustainable,
-              empowering, and built for people that have tried everything
-              else and are ready for a healthy and better life. I cannot
-              recommend Hal enough!&quot;
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-black/10 p-6">
             <div className="grid grid-cols-1 gap-4">
               <TestimonialImage
                 src="/testimonials/chris-d-front.png"
@@ -168,19 +145,14 @@ export function ClientWins() {
           </div>
 
           <div className="rounded-2xl border border-black/10 p-6">
-            <div className="grid grid-cols-1 gap-4">
-              <TestimonialImage
-                src="/testimonials/yuriy-front.png"
-                alt="Yuriy A. front-facing before and after"
-              />
-              <TestimonialImage
-                src="/testimonials/yuriy-side.png"
-                alt="Yuriy A. side-facing before and after"
-              />
-            </div>
+            <TestimonialImage
+              src="/testimonials/yuriy-before-after-2026.jpg"
+              alt="Yuriy A. before and after, April 2025 and September 2026"
+            />
             <h3 className="mt-5 text-lg font-bold text-black">Yuriy A.</h3>
             <p className="mt-2 text-sm font-semibold text-lime-700">
-              210 lbs → 175.7 lbs (down 34.3 lbs)
+              210 lbs → 185 lbs: fat loss, then maintenance, then muscle
+              building
             </p>
             <p className="mt-3 text-base italic text-gray-600">
               &quot;Just feel so good when that 4th exercise is done for the
@@ -188,6 +160,23 @@ export function ClientWins() {
               something and stay disciplined with habits to make that
               priority happen you can do it. Useful in some of the other
               non-fitness work I am doing... so decisions compound.&quot;
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-black/10 p-6">
+            <TestimonialImage
+              src="/testimonials/sammi-fitting-vs-wedding.jpg"
+              alt="Sammi at her first dress fitting and on her wedding day"
+            />
+            <h3 className="mt-5 text-lg font-bold text-black">Sammi</h3>
+            <p className="mt-2 text-sm font-semibold text-lime-700">
+              30 lbs on her own, then 25 more with Hal
+            </p>
+            <p className="mt-3 text-base italic text-gray-600">
+              She lost the first 30 lbs herself, then the scale stopped
+              moving. We switched her to weekly averages and a plan built
+              around her life, and she dropped 25 more before her wedding
+              day.
             </p>
           </div>
         </div>
@@ -206,7 +195,30 @@ export function MoreClientWins() {
           <h3 className="text-center text-xl font-bold text-black sm:text-2xl">
             More Client Wins
           </h3>
-          <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-1 items-start gap-8 sm:grid-cols-2">
+          <div className="rounded-2xl border border-black/10 p-6">
+            <TestimonialImage
+              src="/testimonials/ben-b-before-after.png"
+              alt="Ben B. before and after transformation"
+            />
+            <h3 className="mt-4 text-center text-lg font-bold text-black">
+              Ben B. (&quot;Benny the Beast&quot;)
+            </h3>
+            <p className="mt-3 text-base italic text-gray-600">
+              &quot;Working with Hal changed my life, and I&apos;ll be
+              forever grateful to him for that. By following his program I
+              lost 28lbs while gaining a tremendous amount of energy and
+              confidence. Hal&apos;s coaching equipped me with a true
+              understanding of how and what to eat and in a way that fits
+              real life. It&apos;s so powerful that 10 months later, I
+              haven&apos;t gained a single pound. Let that sink in. Hal&apos;s
+              results are permanent. His approach is sustainable,
+              empowering, and built for people that have tried everything
+              else and are ready for a healthy and better life. I cannot
+              recommend Hal enough!&quot;
+            </p>
+          </div>
+
             {videoTestimonials.map((v) => (
               <VideoTestimonial
                 key={v.name}

@@ -47,9 +47,9 @@ export default function Pricing() {
           What Your Enrollment Covers
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-base text-gray-600 sm:text-lg">
-          $3,250 gets you two things: your Blueprint (the full custom plan,
-          built in your first 2 weeks) and your first month of 1:1 coaching.
-          From month 2 it&apos;s $400 a month.
+          $3,250 gets you your Blueprint (the full custom plan, built in your
+          first 2 weeks) and your first month of 1:1 coaching. From month 2,
+          ongoing coaching is $400 a month.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
@@ -60,13 +60,8 @@ export default function Pricing() {
           </div>
           <div className="rounded-2xl border border-black/10 p-6 sm:p-8">
             <p className="text-sm font-bold uppercase tracking-widest text-lime-700">Part 2</p>
-            <h3 className="mt-1 text-xl font-bold text-black">Month 1 of 1:1 Coaching</h3>
+            <h3 className="mt-1 text-xl font-bold text-black">Ongoing Monthly Coaching</h3>
             <List items={monthOne} />
-            <p className="mt-6 text-base text-gray-600">
-              Then $400 a month. Your card is charged automatically starting
-              about 5 weeks after you enroll, so there&apos;s nothing to
-              remember.
-            </p>
           </div>
         </div>
 
