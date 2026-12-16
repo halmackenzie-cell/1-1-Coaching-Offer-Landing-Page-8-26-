@@ -8,7 +8,7 @@ const videoTestimonials = [
     aspect: "aspect-[9/16]",
     title: "Real Estate Private Equity",
     description:
-      "“Hal's greatest strength is that he created a program that works for the everyday person. He's not a body builder or professional athlete. He's a regular dude with a finance job that transformed his health and body without taking away his ‘life’. I lost 15 pounds (10% of weight) in 3 months with Hal. I gained strength, energy, and most importantly habits. His coaching has made a life long impact to me.”",
+      "“Hal's greatest strength is that he created a program that works for the everyday person. He's not a body builder or professional athlete. He's a regular dude with a finance job that transformed his health and body without taking away his ‘life’. I lost [12 pounds] in 3 months with Hal. I gained strength, energy, and most importantly habits. His coaching has made a life long impact to me.”",
   },
   {
     name: "Pete L.",
@@ -135,7 +135,7 @@ export function ClientWins() {
             </h3>
             <p className="mt-3 text-base italic text-gray-600">
               Full body recomposition (losing fat and building muscle at
-              the same time) in about 5 months.
+              the same time) in about 8 months.
             </p>
             <div className="relative mt-4 aspect-video w-full overflow-hidden rounded-xl bg-gray-100">
               <iframe
