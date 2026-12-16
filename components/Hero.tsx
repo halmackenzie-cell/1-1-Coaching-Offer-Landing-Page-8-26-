@@ -18,7 +18,7 @@ export default function Hero() {
           pizza and nights out they love.
         </p>
         <p className="mx-auto mt-4 max-w-2xl text-base font-semibold text-black sm:text-lg">
-          15 years in finance. Got up to 242 lbs. Lost 67. Then got jacked.
+          15 years in finance. Ballooned to 242 lbs. Then lost 67. And then got jacked.
         </p>
         <p className="mx-auto mt-2 max-w-2xl text-base text-gray-600 sm:text-lg">
           All while moving up to an executive role, starting a family,
