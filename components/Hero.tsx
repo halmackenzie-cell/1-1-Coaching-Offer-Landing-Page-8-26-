@@ -21,9 +21,9 @@ export default function Hero() {
           15 years in finance. Ballooned to 242 lbs. Then lost 67. And then got jacked.
         </p>
         <p className="mx-auto mt-2 max-w-2xl text-base text-gray-600 sm:text-lg">
-          All while moving up to an executive role, starting a family,
-          building this business on the side and keeping a real social
-          life.
+          All while moving up to an executive role and managing a team of
+          5, starting a family, building this business on the side and
+          keeping a real social life.
         </p>
 
         <div className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-6 sm:gap-10">
