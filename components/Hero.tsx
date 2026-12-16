@@ -31,9 +31,6 @@ export default function Hero() {
             <p className="text-center text-sm font-semibold uppercase tracking-wide text-gray-500">
               Old Hal
             </p>
-            <p className="mt-1 text-center text-sm text-gray-600">
-              242 lbs, deep in a finance career
-            </p>
             <div className="mt-2">
               <TestimonialImage
                 src="/testimonials/hal-before-1.jpg"
@@ -46,9 +43,6 @@ export default function Hero() {
           <div>
             <p className="text-center text-sm font-semibold uppercase tracking-wide text-gray-500">
               Current Hal
-            </p>
-            <p className="mt-1 text-center text-sm text-gray-600">
-              67 lbs down and jacked, all done while working in finance
             </p>
             <div className="mt-2">
               <TestimonialImage
