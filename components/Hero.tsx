@@ -1,4 +1,4 @@
-import { BOOKING_URL, STRIPE_PAYMENT_LINK, PRICING_DISCLOSURE } from "@/lib/links";
+import { BOOKING_URL, STRIPE_PAYMENT_LINK } from "@/lib/links";
 import TestimonialImage from "@/components/TestimonialImage";
 
 export default function Hero() {
@@ -73,11 +73,8 @@ export default function Hero() {
         </div>
 
         <p className="mx-auto mt-4 max-w-xl text-sm font-semibold text-black">
-          I take on 2 to 3 new clients a month. Weekly Loom feedback and
-          direct access only work if I keep my roster small.
+          I take on 2 to 3 new clients a month.
         </p>
-
-        <p className="mt-4 text-sm text-gray-600">{PRICING_DISCLOSURE}</p>
       </div>
     </section>
   );

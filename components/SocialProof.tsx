@@ -24,19 +24,15 @@ const videoTestimonials = [
   },
 ];
 
-export default function SocialProof() {
+export function HalStory() {
   return (
     <section className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
-        <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
-          Social Proof and Testimonials
-        </h2>
-
         {/* Hal's transformation */}
-        <div className="mx-auto mt-12 max-w-5xl">
-          <h3 className="text-center text-xl font-bold text-black sm:text-2xl">
-            I am Client #1
-          </h3>
+        <div className="mx-auto max-w-5xl">
+          <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
+            I Am Client #1
+          </h2>
           <p className="mx-auto mt-4 max-w-3xl text-center text-base text-gray-600">
             After a decade of bad habits in my 20&apos;s compounding, I peaked
             at 242 lbs in my early 30s. Over the next few years I lost 67
@@ -79,7 +75,6 @@ export default function SocialProof() {
                 src="/testimonials/hal-after-1.jpg"
                 alt="Hal after his transformation, photo 1"
                 aspect="aspect-[3/4]"
-                zoom={2}
               />
               <TestimonialImage
                 src="/testimonials/hal-after-2.jpg"
@@ -106,12 +101,19 @@ export default function SocialProof() {
           </div>
         </div>
 
+      </div>
+    </section>
+  );
+}
+
+export function ClientWins() {
+  return (
+    <section className="px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-6xl">
         {/* Client results */}
-        <div className="mt-20">
-          <h3 className="text-center text-xl font-bold text-black sm:text-2xl">
-            Client Wins
-          </h3>
-        </div>
+        <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
+          Client Wins
+        </h2>
         <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-3">
           <div className="rounded-2xl border border-black/10 p-6">
             <TestimonialImage
@@ -190,8 +192,17 @@ export default function SocialProof() {
           </div>
         </div>
 
+      </div>
+    </section>
+  );
+}
+
+export function MoreClientWins() {
+  return (
+    <section className="bg-gray-50 px-4 py-16 sm:px-6 sm:py-24">
+      <div className="mx-auto max-w-6xl">
         {/* More client wins - video only */}
-        <div className="mt-20">
+        <div>
           <h3 className="text-center text-xl font-bold text-black sm:text-2xl">
             More Client Wins
           </h3>
@@ -212,3 +223,4 @@ export default function SocialProof() {
     </section>
   );
 }
+

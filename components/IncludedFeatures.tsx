@@ -126,7 +126,7 @@ function FeatureItem({
 
 export default function IncludedFeatures() {
   return (
-    <section className="px-4 py-16 sm:px-6 sm:py-24">
+    <section className="bg-gray-50 px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-6xl">
         <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
           Features Included in 1:1 Coaching

@@ -9,8 +9,7 @@ export default function GetStarted() {
         </h2>
 
         <p className="mx-auto mt-4 max-w-xl text-sm font-semibold text-black">
-          I take on 2 to 3 new clients a month. Weekly Loom feedback and
-          direct access only work if I keep my roster small.
+          I take on 2 to 3 new clients a month.
         </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
