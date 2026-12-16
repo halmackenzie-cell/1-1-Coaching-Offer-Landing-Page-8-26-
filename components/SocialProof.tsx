@@ -174,9 +174,9 @@ export function ClientWins() {
             </p>
             <p className="mt-3 text-base italic text-gray-600">
               She lost the first 30 lbs herself, then the scale stopped
-              moving. We switched her to weekly averages and a plan built
-              around her life, and she dropped 25 more before her wedding
-              day.
+              moving. Sammi committed to my Weekly Average Approach and her
+              customized plan built around her life, and she dropped 25 more
+              before her wedding day.
             </p>
           </div>
         </div>
