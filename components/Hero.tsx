@@ -9,13 +9,12 @@ export default function Hero() {
           Peak Performance Program
         </span>
         <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-black sm:text-5xl">
-          Get Lean and Strong: Without Giving Up Your Career, Your Social
-          Life, or Your Beer
+          Lose the Last 10 to 25 lbs Without Giving Up Beer, Pizza or
+          Dinners Out
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-base text-gray-600 sm:text-lg">
           1:1 coaching for busy professionals over 30 who want to lose fat
-          and build muscle without living in the gym or giving up the beer,
-          pizza and nights out they love.
+          and build muscle without living in the gym.
         </p>
         <p className="mx-auto mt-4 max-w-2xl text-base font-semibold text-black sm:text-lg">
           15 years in finance. Ballooned to 242 lbs. Then lost 67. And then got jacked.
