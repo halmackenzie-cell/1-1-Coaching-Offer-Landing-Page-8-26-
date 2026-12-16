@@ -8,6 +8,9 @@ export default function Hero() {
         <span className="inline-block rounded-full bg-lime-400 px-6 py-2 text-lg font-bold uppercase tracking-widest text-black sm:text-2xl">
           Peak Performance Program
         </span>
+        <p className="mt-3 text-sm font-semibold uppercase tracking-widest text-gray-500">
+          A 6-month 1:1 program for busy professionals over 30
+        </p>
         <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-black sm:text-5xl">
           Lose the Last 10 to 25 lbs Without Giving Up Beer, Pizza or
           Dinners Out

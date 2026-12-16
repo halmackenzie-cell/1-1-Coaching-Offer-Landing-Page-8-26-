@@ -114,6 +114,10 @@ export function ClientWins() {
         <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
           Client Wins
         </h2>
+        <p className="mx-auto mt-4 max-w-2xl text-center text-base text-gray-600 sm:text-lg">
+          My average client loses at least 20 lbs in their first 6 months,
+          and learns how to keep it off for life.
+        </p>
         <div className="mt-10 grid grid-cols-1 items-start gap-10 lg:grid-cols-3">
           <div className="rounded-2xl border border-black/10 p-6">
             <div className="grid grid-cols-1 gap-4">

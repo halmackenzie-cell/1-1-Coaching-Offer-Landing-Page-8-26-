@@ -32,6 +32,11 @@ const bucket1 = [
     linkHref: "https://www.loom.com/share/85d081e592604b98885f5b6b8a309660",
   },
   {
+    title: "Your Drinking Game Plan",
+    description:
+      "A weekly drink target (usually up to about 10) with room for the big nights: weddings, golf trips, client dinners. You stay social and the scale still moves.",
+  },
+  {
     title: "Custom Mental Fitness Program",
     description:
       "Train your mind like you train your body. Using my Mental Fitness Operating System (MFOS) framework, we'll build a personalized mental fitness routine to take your performance in all facets of life to the next level.",
@@ -67,7 +72,7 @@ const bucket2 = [
   {
     title: "Access to Hal the Health Coach AI",
     description:
-      "During the entirety of your coaching you will receive access to Hal the Health Coach AI, custom GPTs that I have trained thoroughly in my coaching approach and expertise. My Nutrition Coach and Fitness Coach are live, with others to come. Ask them questions on any topic within their expertise and receive responses immediately, as if you were talking directly to me.",
+      "During the entirety of your coaching you will receive access to Hal the Health Coach AI, custom GPTs that I have trained thoroughly in my coaching approach and expertise. That includes my Menu Analyzer, which helps you pick the best order at any restaurant, plus my Nutrition Coach and Fitness Coach. Ask them questions on any topic within their expertise and receive responses immediately, as if you were talking directly to me.",
   },
 ];
 
