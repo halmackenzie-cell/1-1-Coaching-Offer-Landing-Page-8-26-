@@ -13,11 +13,12 @@ export default function Hero() {
           Life, or Your Beer
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-base text-gray-600 sm:text-lg">
-          1:1 coaching for busy professionals over 30 who want to lose the
-          last 10 to 25 lbs, build muscle and keep the life they&apos;ve
-          worked hard for. Built by a guy who spent 15 years in finance,
-          lost 67 lbs, then got jacked (while starting a family, holding down a
-          demanding job and keeping a real social life).
+          1:1 coaching for busy professionals over 30 who want to lose fat
+          and build muscle without living in the gym or giving up the beer,
+          pizza and nights out they love. Built by a guy who spent 15 years
+          in finance, lost 67 lbs, then got jacked (while moving up to an
+          executive role, building this business and coaching clients on
+          the side, starting a family and keeping a real social life).
         </p>
 
         <div className="mx-auto mt-8 grid max-w-xl grid-cols-2 gap-6 sm:gap-10">
