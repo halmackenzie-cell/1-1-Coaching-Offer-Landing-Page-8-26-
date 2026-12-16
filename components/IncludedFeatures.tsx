@@ -32,11 +32,6 @@ const bucket1 = [
     linkHref: "https://www.loom.com/share/85d081e592604b98885f5b6b8a309660",
   },
   {
-    title: "Advanced Biomarker Analysis",
-    description:
-      "Your lab work can now be integrated into your coaching plan via my partnership with Vitality. Receive advanced blood panels at the beginning of your coaching, allowing your program to be further customized to optimize levels and address any deficiencies. Re-test 6 months later to monitor improvement. (lab work is a $1000 add-on to the standard pricing)",
-  },
-  {
     title: "Custom Mental Fitness Program",
     description:
       "Train your mind like you train your body. Using my Mental Fitness Operating System (MFOS) framework, we'll build a personalized mental fitness routine to take your performance in all facets of life to the next level.",
@@ -60,9 +55,9 @@ const bucket2 = [
       "My personal shortlist of meal delivery services, specialty food brands, and frozen meat/fish delivery, plus a full recipe library so “what do I eat” is never a daily decision.",
   },
   {
-    title: "Lifetime Access to the Winning & Wellness Community",
+    title: "Access to My Client Community (Launching Q1 2027)",
     description:
-      "A private community of people who refuse to choose between climbing their career and building their body. A revamped version is coming soon. 1:1 clients receive lifetime access. Everyone else will pay a monthly subscription.",
+      "A private group for people building their body around a big career, a family and a real social life. It launches in Q1 2027, and every 1:1 client gets in.",
   },
   {
     title: "Your Coach's Weekly Recap, Right Back at You",
