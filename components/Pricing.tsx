@@ -157,6 +157,17 @@ export default function Pricing() {
           </div>
         </div>
 
+        {/* Challenge credit */}
+        <div className="mx-auto mt-12 max-w-3xl rounded-2xl bg-lime-100 p-6 text-center sm:p-8">
+          <h3 className="text-lg font-bold text-black sm:text-xl">
+            Did the Winter Shred Showdown?
+          </h3>
+          <p className="mx-auto mt-3 max-w-2xl text-base text-gray-700">
+            Your entry fee comes off your enrollment if you sign up by
+            January 31 ($49 solo, $79 for two). Book a call or reply to any
+            of my challenge emails and I&apos;ll set it up.
+          </p>
+        </div>
       </div>
     </section>
   );
