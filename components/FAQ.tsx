@@ -18,12 +18,12 @@ const faqs = [
   {
     question: "How long should I plan on?",
     answer:
-      "Most clients stay 6 months or longer, because real transformations take time (none of the client wins you're reading about happened in a few weeks). Your first month is included in enrollment, then coaching is $400 a month for as long as it's working for you.",
+      "Most clients stay on my roster for 8 to 12 months or longer, and I have a couple who've been with me for over 2 years. Real transformations take time (none of the client wins you're reading about happened in a few weeks). Your first month is included in enrollment, then coaching is $400 a month for as long as you'd like to remain on the roster.",
   },
   {
     question: "How much time does this actually take each week?",
     answer:
-      "Less than most people expect. Your weekly check-in takes ~10 minutes to fill out. I send back a 10-20 minute Loom video for you to watch at your convenience. Calls are entirely optional and on your schedule: some clients talk to me weekly, some barely need to. The actual time cost is showing up for your workouts and eating within your targets, which you're already spending time on today, just without a plan behind it.",
+      "Less than most people expect. Your weekly check-in takes about 15 minutes to fill out. I send back a 5 to 10 minute Loom video for you to watch whenever it suits you. Live calls are entirely optional and on your schedule: some clients talk to me weekly, some barely need to. The actual time cost is showing up for your workouts and planning your nutrition, which you're already spending time on today, just without enough of a system behind it.",
   },
   {
     question:

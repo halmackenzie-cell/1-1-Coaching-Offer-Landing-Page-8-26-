@@ -32,9 +32,9 @@ export default function GetStarted() {
         </div>
 
         <p className="mx-auto mt-8 max-w-2xl text-base text-gray-600">
-          $3,250 enrollment (covers your Blueprint and your first month of
-          coaching), then $400/month from month 2. Most clients stay 6
-          months or longer: that&apos;s when the big transformations show up. Coaching
+          $3,250 enrollment (covers your customized program and your first
+          month of coaching), then $400/month from month 2. Most clients stay
+          on my roster for 8 to 12 months or longer. Coaching
           for two is $5,250, then $650/month for both of you.
         </p>
 

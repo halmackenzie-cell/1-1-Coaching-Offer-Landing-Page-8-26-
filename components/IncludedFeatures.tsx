@@ -50,11 +50,6 @@ const bucket2 = [
       "Via the WhatsApp group I share meals and snacks that I eat in real time as well as workout tips and any other strategies that come to mind during my real day to day. And through the Instagram Group, I'll help you navigate the sea of noise that is health influencer social media by sharing the accounts I follow and trust and the posts that resonate the most.",
   },
   {
-    title: "Done-for-You Grocery Lists via Instacart",
-    description:
-      "No more decision fatigue at the store. Load my pre-built lists into your cart with a few taps and let groceries show up at your door.",
-  },
-  {
     title: "Nutrition Resource Vault + 100 High-Protein Recipes",
     description:
       "My personal shortlist of meal delivery services, specialty food brands, and frozen meat/fish delivery, plus a full recipe library so “what do I eat” is never a daily decision.",
@@ -73,6 +68,11 @@ const bucket2 = [
     title: "Access to Hal the Health Coach AI",
     description:
       "During the entirety of your coaching you will receive access to Hal the Health Coach AI, custom GPTs that I have trained thoroughly in my coaching approach and expertise. That includes my Menu Analyzer, which helps you pick the best order at any restaurant, plus my Nutrition Coach and Fitness Coach. Ask them questions on any topic within their expertise and receive responses immediately, as if you were talking directly to me.",
+  },
+  {
+    title: "Your Executive Health Scorecard",
+    description:
+      "Upload your labs, DEXA or VO2 max results (or type them in) and my scorecard grades the 8 markers that matter most for a long, healthy life: VO2 max, blood pressure, ApoB and lipids, HbA1c, waist-to-height ratio, visceral fat and lean mass. Every marker shows exactly where you stand against published guidelines, which ones to work on first, and the habits that move several of them at once. Retest and track your progress over time.",
   },
 ];
 

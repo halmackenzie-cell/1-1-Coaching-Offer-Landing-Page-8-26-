@@ -1,16 +1,15 @@
 import { BOOKING_URL, STRIPE_PAYMENT_LINK, STRIPE_COUPLES_LINK } from "@/lib/links";
 
-const blueprint = [
+const program = [
   "Fix My Habits Audit: you tell me how you eat, drink, train, sleep and work, and I send back direct, line-by-line fixes",
   "Nutrition targets, customized to your goals and timeline",
-  "Sample meal plan and grocery list built around the food and restaurants you already eat",
+  "Custom meal plan and grocery list built around the food and restaurants you already eat",
   "Custom training program built around your schedule, equipment and injury history, with video demos for every exercise",
   "45-minute kickoff call to walk through the whole plan",
-  "Recipe library plus my guides for eating out and travel",
 ];
 
 const monthOne = [
-  "Weekly check-ins (about 10 minutes to fill out) with a personal Loom video back from me",
+  "Weekly check-ins (about 15 minutes to fill out) with a personal Loom video back from me",
   "Full access to my coaching app: the complete curriculum, daily accountability and direct messaging",
   "Unlimited strategy calls, on your schedule",
   "Every perk listed above",
@@ -47,42 +46,24 @@ export default function Pricing() {
           What Your Enrollment Covers
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-base text-gray-600 sm:text-lg">
-          $3,250 gets you your Blueprint (the full custom plan, built in your
-          first 2 weeks) and your first month of 1:1 coaching. From month 2,
-          ongoing coaching is $400 a month.
+          $3,250 gets you your customized program (built in your first 2
+          weeks) and your first month of 1:1 coaching. From month 2, ongoing
+          coaching is $400 a month for as long as you stay on my roster.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
           <div className="rounded-2xl border border-black/10 p-6 sm:p-8">
             <p className="text-sm font-bold uppercase tracking-widest text-lime-700">Part 1</p>
-            <h3 className="mt-1 text-xl font-bold text-black">Your Blueprint</h3>
-            <p className="mt-1 text-sm font-semibold text-gray-500">About 5 hours of my time: a $1,250 value</p>
-            <List items={blueprint} />
+            <h3 className="mt-1 text-xl font-bold text-black">Your Customized Program</h3>
+            <List items={program} />
           </div>
           <div className="rounded-2xl border border-black/10 p-6 sm:p-8">
             <p className="text-sm font-bold uppercase tracking-widest text-lime-700">Part 2</p>
             <h3 className="mt-1 text-xl font-bold text-black">Ongoing Monthly Coaching</h3>
-            <p className="mt-1 text-sm font-semibold text-gray-500">About 4.5 hours of my time a month: a $1,125 value</p>
             <List items={monthOne} />
           </div>
         </div>
 
-        <div className="mx-auto mt-10 max-w-2xl rounded-2xl bg-black p-6 text-center sm:p-8">
-          <p className="text-sm font-bold uppercase tracking-widest text-lime-400">The math, at my $250/hour rate</p>
-          <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <div>
-              <p className="text-3xl font-extrabold text-white">~$8,000</p>
-              <p className="mt-1 text-sm text-gray-300">of my time over 6 months (Blueprint + 6 months of coaching)</p>
-            </div>
-            <div>
-              <p className="text-3xl font-extrabold text-lime-400">$5,250</p>
-              <p className="mt-1 text-sm text-gray-300">what you pay over those 6 months ($3,250, then $400 a month)</p>
-            </div>
-          </div>
-          <p className="mt-4 text-sm text-gray-400">
-            Most clients stay 6 months or longer. The app, the curriculum and every perk above come on top.
-          </p>
-        </div>
 
         <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-black/10 p-6 sm:p-8">
           <h3 className="text-lg font-bold text-black sm:text-xl">My Commitment to You</h3>
@@ -130,7 +111,7 @@ export default function Pricing() {
           <p className="mx-auto mt-4 max-w-2xl text-base text-gray-300">
             Same kitchen, same calendar, same Friday night pizza. When you
             both have a plan, it gets a lot easier to stick to it. You each
-            get your own Blueprint (your bodies and goals are different) and
+            get your own customized program (your bodies and goals are different) and
             your own weekly check-ins and Loom videos, and I build the meals
             and grocery list around how your household actually eats.
           </p>
@@ -138,7 +119,7 @@ export default function Pricing() {
             <div className="rounded-xl bg-white/10 p-4">
               <p className="text-3xl font-extrabold text-lime-400">$5,250</p>
               <p className="mt-1 text-sm text-gray-300">
-                enrollment for both of you (2 Blueprints + month 1)
+                enrollment for both of you (2 customized programs + month 1)
               </p>
             </div>
             <div className="rounded-xl bg-white/10 p-4">
