@@ -6,16 +6,18 @@ const bonuses = [
       "Upload your labs, DEXA or VO2 max results (or type them in) and my scorecard grades the 8 markers that matter most for a long, healthy life: VO2 max, blood pressure, ApoB and lipids, HbA1c, waist-to-height ratio, visceral fat and lean mass. You see exactly where you stand, which markers to work on first and the habits that move several of them at once. Retest and track your progress over time.",
   },
   {
+    worry: "\u201cI eat out 4 nights a week for work.\u201d",
+    title: "Hal the Health Coach AI",
+    image: "/bonuses/menu-analyzer.png",
+    imageAlt: "My Menu Analyzer: send a menu photo or restaurant name and get the 3 best picks",
+    description:
+      "Snap a menu and my Menu Analyzer gives you the best order at any restaurant in seconds. My AI Fitness Coach answers your training questions any time of day. And I'm building a whole suite of new tools over the coming months: you get every one as it's released.",
+  },
+  {
     worry: "\u201cI\u2019m not giving up drinking.\u201d",
     title: "Your Drinking Game Plan",
     description:
       "My hands-on guide to drinking and still losing fat. You set your weekly drink target (usually up to about 10), build your week around the big nights (weddings, golf trips, client dinners) and track it, so you stay social and the scale still moves.",
-  },
-  {
-    worry: "\u201cI eat out 4 nights a week for work.\u201d",
-    title: "Hal the Health Coach AI",
-    description:
-      "Snap a menu and my Menu Analyzer gives you the best order at any restaurant in seconds. My AI Fitness Coach answers your training questions any time of day. And I'm building a whole suite of new tools over the coming months: you get every one as it's released.",
   },
 ];
 
@@ -34,6 +36,10 @@ export default function Bonuses() {
           {bonuses.map((b) => (
             <div key={b.title} className="rounded-2xl border border-black/10 bg-white p-6 sm:p-8">
               <p className="text-sm font-semibold italic text-gray-500">{b.worry}</p>
+              {"image" in b && b.image && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={b.image} alt={b.imageAlt} className="mt-4 w-full rounded-xl border border-black/10" />
+              )}
               <h3 className="mt-3 text-lg font-bold text-black">{b.title}</h3>
               <p className="mt-3 text-base text-gray-600">{b.description}</p>
             </div>
