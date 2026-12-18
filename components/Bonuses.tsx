@@ -36,16 +36,25 @@ export default function Bonuses() {
           Built for the 3 things I hear on almost every call, right before
           someone decides.
         </p>
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
-          {bonuses.map((b) => (
-            <div key={b.title} className="rounded-2xl border border-black/10 bg-white p-6 sm:p-8">
-              <p className="text-sm font-semibold italic text-gray-500">{b.worry}</p>
+        <div className="mt-12 space-y-10">
+          {bonuses.map((b, i) => (
+            <div
+              key={b.title}
+              className={`flex flex-col gap-8 rounded-2xl border border-black/10 bg-white p-6 sm:p-10 md:items-center ${
+                i % 2 === 1 ? "md:flex-row-reverse" : "md:flex-row"
+              }`}
+            >
               {"image" in b && b.image && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={b.image} alt={b.imageAlt} className="mt-4 w-full rounded-xl border border-black/10" />
+                <div className="md:w-1/2">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={b.image} alt={b.imageAlt} className="w-full rounded-xl border border-black/10" />
+                </div>
               )}
-              <h3 className="mt-3 text-lg font-bold text-black">{b.title}</h3>
-              <p className="mt-3 text-base text-gray-600">{b.description}</p>
+              <div className="md:w-1/2">
+                <p className="text-base font-semibold italic text-gray-500">{b.worry}</p>
+                <h3 className="mt-3 text-xl font-bold text-black sm:text-2xl">{b.title}</h3>
+                <p className="mt-3 text-base text-gray-600 sm:text-lg">{b.description}</p>
+              </div>
             </div>
           ))}
         </div>
