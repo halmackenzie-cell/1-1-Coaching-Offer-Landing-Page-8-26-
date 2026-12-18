@@ -98,7 +98,7 @@ export default function ChooseYourPath() {
             >
               {t.featured && (
                 <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-lime-400 px-4 py-1 text-xs font-bold uppercase tracking-widest text-black">
-                  Where the results happen
+                  Most clients choose this
                 </span>
               )}
               <h3 className={`text-xl font-bold ${t.featured ? "text-white" : "text-black"}`}>{t.name}</h3>
