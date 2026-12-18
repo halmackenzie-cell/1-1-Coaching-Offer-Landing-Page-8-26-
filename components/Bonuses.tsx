@@ -5,7 +5,7 @@ const bonuses = [
     image: "/bonuses/scorecard.png",
     imageAlt: "Executive Health Scorecard summary: markers graded, top priorities and the habits that improve them",
     description:
-      "Upload your labs, DEXA or VO2 max results (or type them in) and my scorecard grades the 8 markers that matter most for a long, healthy life: VO2 max, blood pressure, ApoB and lipids, HbA1c, waist-to-height ratio, visceral fat and lean mass. You see exactly where you stand, which markers to work on first and the habits that move several of them at once. Retest and track your progress over time.",
+      "Your 8 key longevity markers graded against US and European medical guidelines, with your top priorities and exactly what to work on.",
   },
   {
     worry: "\u201cI eat out 4 nights a week for work.\u201d",
