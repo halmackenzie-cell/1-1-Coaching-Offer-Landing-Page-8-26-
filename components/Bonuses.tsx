@@ -2,6 +2,8 @@ const bonuses = [
   {
     worry: "\u201cWill losing weight actually fix my health?\u201d",
     title: "Your Executive Health Scorecard",
+    image: "/bonuses/scorecard.png",
+    imageAlt: "Executive Health Scorecard summary: markers graded, top priorities and the habits that improve them",
     description:
       "Upload your labs, DEXA or VO2 max results (or type them in) and my scorecard grades the 8 markers that matter most for a long, healthy life: VO2 max, blood pressure, ApoB and lipids, HbA1c, waist-to-height ratio, visceral fat and lean mass. You see exactly where you stand, which markers to work on first and the habits that move several of them at once. Retest and track your progress over time.",
   },
@@ -16,8 +18,10 @@ const bonuses = [
   {
     worry: "\u201cI\u2019m not giving up drinking.\u201d",
     title: "Your Drinking Game Plan",
+    image: "/bonuses/drink-less-guide.png",
+    imageAlt: "Drink Less Without Quitting, Hal's guide",
     description:
-      "My hands-on guide to drinking and still losing fat. You set your weekly drink target (usually up to about 10), build your week around the big nights (weddings, golf trips, client dinners) and track it, so you stay social and the scale still moves.",
+      "Built on my Drink Less Without Quitting system, the same one I used to go from 25+ drinks a week to 5 to 10 and still get lean. We set your weekly target and drinking days, plan around client dinners and big nights, cut the throwaway drinks and track it with my 4-week tracker. You stay social and the scale still moves.",
   },
 ];
 
