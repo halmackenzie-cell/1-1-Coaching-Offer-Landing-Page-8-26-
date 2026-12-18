@@ -18,7 +18,7 @@ const faqs = [
   {
     question: "How long should I plan on?",
     answer:
-      "Most clients stay on my roster for 8 to 12 months or longer, and I have a couple who've been with me for over 2 years. Real transformations take time (none of the client wins you're reading about happened in a few weeks). Your first month is included in enrollment, then coaching is $400 a month for as long as you'd like to remain on the roster.",
+      "Most clients stay on my roster for 8 to 12 months or longer, and I have a couple who've been with me for over 2 years. Real transformations take time (none of the client wins you're reading about happened in a few weeks). Your first month is included in enrollment, then coaching is $400 a month for as long as you'd like to remain on the roster. On Feb 1 enrollment goes up to $3,750 and coaching to $450 a month. Join by Jan 31 and you keep $400 a month for as long as you stay. Current clients keep the rate they have.",
   },
   {
     question: "How much time does this actually take each week?",

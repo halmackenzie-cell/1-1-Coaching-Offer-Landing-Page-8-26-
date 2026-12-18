@@ -49,6 +49,8 @@ export default function Pricing() {
           $3,250 gets you your customized program (built in your first 2
           weeks) and your first month of 1:1 coaching. From month 2, ongoing
           coaching is $400 a month for as long as you stay on my roster.
+          On Feb 1 this goes up to $3,750 and $450 a month. Join by Jan 31
+          and your $400 rate is locked in for as long as you stay.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
@@ -131,7 +133,9 @@ export default function Pricing() {
           <p className="mx-auto mt-4 max-w-xl text-sm text-gray-400">
             Two separate enrollments would be $6,500 up front and $800 a
             month. Coaching together saves you $1,250 to start and $150
-            every month after.
+            every month after. On Feb 1 coaching for two goes up to $6,000
+            and $725 a month. Join by Jan 31 and keep $650 a month for as
+            long as you both stay.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a

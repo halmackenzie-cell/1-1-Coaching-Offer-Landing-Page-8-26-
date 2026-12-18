@@ -7,6 +7,7 @@ type Tier = {
   intro: string;
   items: string[];
   footnote?: string;
+  priceAlert?: string;
   excluded?: string;
   featured?: boolean;
   cta: { label: string; href: string };
@@ -33,6 +34,7 @@ const tiers: Tier[] = [
     name: "Peak Performance Program",
     price: "$3,250",
     priceNote: "enrollment, then $400/month from month 2",
+    priceAlert: "Going up to $3,750 + $450/month on Feb 1. Join by Jan 31 and keep $400/month for as long as you stay.",
     intro: "Your plan, plus me in your corner every week until it sticks.",
     items: [
       "Your full customized program, including meal plan and grocery list",
@@ -106,6 +108,9 @@ export default function ChooseYourPath() {
                 {t.price}
               </p>
               <p className={`mt-1 text-sm ${t.featured ? "text-gray-300" : "text-gray-500"}`}>{t.priceNote}</p>
+              {t.priceAlert && (
+                <p className="mt-3 rounded-lg bg-lime-400/15 px-3 py-2 text-sm font-semibold text-lime-300">{t.priceAlert}</p>
+              )}
               <p className={`mt-4 text-base font-semibold ${t.featured ? "text-white" : "text-black"}`}>{t.intro}</p>
               <ul className="mt-4 space-y-3">
                 {t.items.map((item) => (
