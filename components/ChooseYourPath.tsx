@@ -47,8 +47,8 @@ const tiers: Tier[] = [
   },
   {
     name: "Executive Program",
-    price: "$20,000",
-    priceNote: "for 6 months",
+    price: "$25,000",
+    priceNote: "for 6 months, then $400/month on the Peak Performance Program if you want to keep going",
     intro: "Everything in the Peak Performance Program, plus me in person and your full health data.",
     items: [
       "90-minute in-person kickoff in NYC or Hoboken",
