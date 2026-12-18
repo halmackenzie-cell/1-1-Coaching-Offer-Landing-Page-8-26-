@@ -52,7 +52,7 @@ const tiers: Tier[] = [
     intro: "Everything in the Peak Performance Program, plus me in person and your full health data.",
     items: [
       "90-minute in-person kickoff in NYC or Hoboken",
-      "2 in-person training sessions a month",
+      "2 in-person training sessions a month: I come to your home, office or building gym, or we train at my gym in Hoboken",
       "Your own standing weekly call, held for you every week",
       "Full biomarker panel at the start and at month 6",
       "DEXA scan every 3 months",
