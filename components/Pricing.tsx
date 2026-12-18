@@ -43,7 +43,7 @@ export default function Pricing() {
     <section id="pricing" className="px-4 py-16 sm:px-6 sm:py-24">
       <div className="mx-auto max-w-5xl">
         <h2 className="text-center text-2xl font-extrabold tracking-tight text-black sm:text-4xl">
-          What Your Enrollment Covers
+          Peak Performance Program: What Your Enrollment Covers
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-base text-gray-600 sm:text-lg">
           $3,250 gets you your customized program (built in your first 2
@@ -68,9 +68,10 @@ export default function Pricing() {
         <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-black/10 p-6 sm:p-8">
           <h3 className="text-lg font-bold text-black sm:text-xl">My Commitment to You</h3>
           <p className="mt-3 text-base text-gray-700">
-            Complete every weekly check-in and follow your plan at least 90%
-            of the time for 6 months. If you haven&apos;t lost at least 10% of
-            your starting body weight (that&apos;s 20 lbs if you start at 200),
+            For 6 months, do three things 9 weeks out of 10: complete your
+            weekly check-in, track your nutrition and hit your targets, and
+            log your workouts. If you haven&apos;t lost at least 10% of your
+            starting body weight (that&apos;s 20 lbs if you start at 200),
             I&apos;ll coach you free until you do.
           </p>
           <p className="mt-3 text-sm italic text-gray-500">

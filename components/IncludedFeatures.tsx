@@ -32,11 +32,6 @@ const bucket1 = [
     linkHref: "https://www.loom.com/share/85d081e592604b98885f5b6b8a309660",
   },
   {
-    title: "Your Drinking Game Plan",
-    description:
-      "A weekly drink target (usually up to about 10) with room for the big nights: weddings, golf trips, client dinners. You stay social and the scale still moves.",
-  },
-  {
     title: "Custom Mental Fitness Program",
     description:
       "Train your mind like you train your body. Using my Mental Fitness Operating System (MFOS) framework, we'll build a personalized mental fitness routine to take your performance in all facets of life to the next level.",
@@ -63,16 +58,6 @@ const bucket2 = [
     title: "Your Coach's Weekly Recap, Right Back at You",
     description:
       "Accountability runs both directions. Each week I share my own weekly check in with my clients to give you a closer look into my day to day routine and strategies.",
-  },
-  {
-    title: "Access to Hal the Health Coach AI",
-    description:
-      "During the entirety of your coaching you will receive access to Hal the Health Coach AI, custom GPTs that I have trained thoroughly in my coaching approach and expertise. That includes my Menu Analyzer, which helps you pick the best order at any restaurant, plus my Nutrition Coach and Fitness Coach. Ask them questions on any topic within their expertise and receive responses immediately, as if you were talking directly to me.",
-  },
-  {
-    title: "Your Executive Health Scorecard",
-    description:
-      "Upload your labs, DEXA or VO2 max results (or type them in) and my scorecard grades the 8 markers that matter most for a long, healthy life: VO2 max, blood pressure, ApoB and lipids, HbA1c, waist-to-height ratio, visceral fat and lean mass. Every marker shows exactly where you stand against published guidelines, which ones to work on first, and the habits that move several of them at once. Retest and track your progress over time.",
   },
 ];
 

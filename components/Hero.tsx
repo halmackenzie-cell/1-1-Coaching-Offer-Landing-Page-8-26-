@@ -16,8 +16,8 @@ export default function Hero() {
           Dinners Out
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-base text-gray-600 sm:text-lg">
-          1:1 coaching for busy professionals over 30 who want to lose fat
-          and build muscle without living in the gym.
+          My average client loses at least 20 lbs in their first 6 months,
+          and learns how to keep it off for life.
         </p>
         <p className="mx-auto mt-4 max-w-2xl text-base font-semibold text-black sm:text-lg">
           15 years in finance. Ballooned to 242 lbs. Then lost 67. And then got jacked.
@@ -77,6 +77,9 @@ export default function Hero() {
 
         <p className="mx-auto mt-4 max-w-xl text-sm font-semibold text-black">
           I take on 2 to 3 new clients a month.
+        </p>
+        <p className="mx-auto mt-2 max-w-xl text-sm text-gray-600">
+          Backed by My Commitment to You: lose at least 10% of your body weight in 6 months, or I coach you free until you do.
         </p>
       </div>
     </section>

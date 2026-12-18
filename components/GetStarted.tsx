@@ -11,6 +11,9 @@ export default function GetStarted() {
         <p className="mx-auto mt-4 max-w-xl text-sm font-semibold text-black">
           I take on 2 to 3 new clients a month.
         </p>
+        <p className="mx-auto mt-2 max-w-xl text-sm text-gray-600">
+          Backed by My Commitment to You: lose at least 10% of your body weight in 6 months, or I coach you free until you do.
+        </p>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
