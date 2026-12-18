@@ -7,6 +7,7 @@ type Tier = {
   intro: string;
   items: string[];
   footnote?: string;
+  excluded?: string;
   featured?: boolean;
   cta: { label: string; href: string };
 };
@@ -22,8 +23,8 @@ const tiers: Tier[] = [
       "Nutrition targets, customized to your goals",
       "Custom training program",
       "Live kickoff call to walk through it",
-      "No weekly check-ins, Loom videos, coaching app, messaging, calls or bonuses",
     ],
+    excluded: "Not included: weekly check-ins, Loom videos, the coaching app, messaging, strategy calls or bonuses.",
     footnote:
       "100% of it comes off your enrollment if you join the Peak Performance Program within 30 days.",
     cta: { label: "Book a Free Call", href: BOOKING_URL },
@@ -96,7 +97,7 @@ export default function ChooseYourPath() {
               }
             >
               {t.featured && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-lime-400 px-4 py-1 text-xs font-bold uppercase tracking-widest text-black">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-lime-400 px-4 py-1 text-xs font-bold uppercase tracking-widest text-black">
                   Most clients choose this
                 </span>
               )}
@@ -114,6 +115,7 @@ export default function ChooseYourPath() {
                   </li>
                 ))}
               </ul>
+              {t.excluded && <p className="mt-4 text-sm text-gray-500">{t.excluded}</p>}
               {t.footnote && (
                 <p className={`mt-4 text-sm italic ${t.featured ? "text-gray-400" : "text-gray-500"}`}>{t.footnote}</p>
               )}
