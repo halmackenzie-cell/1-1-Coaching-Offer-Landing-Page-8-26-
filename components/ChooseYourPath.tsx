@@ -1,4 +1,4 @@
-import { BOOKING_URL, STRIPE_PAYMENT_LINK } from "@/lib/links";
+import { BOOKING_URL, STRIPE_PAYMENT_LINK, STRIPE_PROGRAM_ONLY_LINK } from "@/lib/links";
 
 type Tier = {
   name: string;
@@ -28,7 +28,7 @@ const tiers: Tier[] = [
     excluded: "Not included: weekly check-ins, Loom videos, the coaching app, messaging, strategy calls or bonuses.",
     footnote:
       "100% of it comes off your enrollment if you join the Peak Performance Program within 30 days.",
-    cta: { label: "Book a Free Call", href: BOOKING_URL },
+    cta: { label: "Buy Now: $750", href: STRIPE_PROGRAM_ONLY_LINK },
   },
   {
     name: "Peak Performance Program",
