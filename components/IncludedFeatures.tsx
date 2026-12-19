@@ -50,14 +50,14 @@ const bucket2 = [
       "My personal shortlist of meal delivery services, specialty food brands, and frozen meat/fish delivery, plus a full recipe library so “what do I eat” is never a daily decision.",
   },
   {
-    title: "Access to My Client Community (Launching Q1 2027)",
-    description:
-      "A private group for people building their body around a big career, a family and a real social life. It launches in Q1 2027, and every 1:1 client gets in.",
-  },
-  {
     title: "Your Coach's Weekly Recap, Right Back at You",
     description:
       "Accountability runs both directions. Each week I share my own weekly check in with my clients to give you a closer look into my day to day routine and strategies.",
+  },
+  {
+    title: "Access to My Client Community (Launching Q1 2027)",
+    description:
+      "A private group for people building their body around a big career, a family and a real social life. It launches in Q1 2027, and every 1:1 client gets in.",
   },
 ];
 

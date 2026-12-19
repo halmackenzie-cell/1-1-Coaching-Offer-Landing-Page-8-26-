@@ -12,7 +12,7 @@ export default function GetStarted() {
           I take on 2 to 3 new clients a month.
         </p>
         <p className="mx-auto mt-2 max-w-xl text-sm font-semibold text-lime-700">
-          Prices go up Feb 1. Join by Jan 31 to lock in today&apos;s rate, including $400 a month for as long as you stay.
+          Prices go up Feb 1. Join by Jan 31 to lock in today&apos;s rate.
         </p>
         <p className="mx-auto mt-2 max-w-xl text-sm text-gray-600">
           Backed by My Commitment to You: lose at least 10% of your body weight in 6 months, or I coach you free until you do.
